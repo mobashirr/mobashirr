@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 **ALX Software Engineering Graduate** (Cohort 22) & **Electrical Engineering Student** (7th Semester, Islamic University of Madinah — GPA 4.5/5.0)<br><br>
+🎓 **ALX Software Engineering Graduate** (Cohort 22) & **Electrical Engineering Student** (7th Semester, Islamic University of Madinah )<br><br>
 🤖 **AI Specialization:** Enrolled at **KAUST Academy** (Dec 2026) — exploring practical AI, Edge AI concepts, and workflow automation<br><br>
 🔌 **Hardware & Embedded:** Building custom PCBs and diagnostics with **ESP32 / ESP32-S3**, **STM32**, **Arduino**, and **KiCad** <br><br>
 💻 **Software & Automation:** **Python**, **C++**, **JavaScript**, backend APIs, and web applications<br><br>
